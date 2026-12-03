@@ -307,7 +307,7 @@ def recognize_DGL_lindep(J, L, prime_list, Cp=None, units=None, outfile=None, **
                 ff,
                 remainder,
                 d,
-                clist_ans[:-len(units)], # remove units from the list, they are artifacts of the method
+                clist_ans,
                 ffsmall,
             )  # DEBUG - didn't check that they match...
 
